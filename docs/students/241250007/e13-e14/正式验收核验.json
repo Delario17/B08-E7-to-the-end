@@ -341,5 +341,22 @@
         "workflowName": "E11-E12 integration"
       }
     ]
+  },
+  "final_acceptance": {
+    "date_china": "2026-12-06",
+    "a08_release_tag": "v0.9-rc",
+    "a08_release_sha": "d8f098aaad50a09ad59eef53bc3cd61825e1a132",
+    "a08_formal_e14_test_sha": "781486f2dbe65b6ef087d3a503544facd2dc548e",
+    "a08_release_url": "https://github.com/LoShell/DevOps-Course-Assignment-A08/releases/tag/v0.9-rc",
+    "a08_release_ci": "https://github.com/LoShell/DevOps-Course-Assignment-A08/actions/runs/47541494506",
+    "a08_c1_acceptance_url": "https://github.com/LoShell/DevOps-Course-Assignment-A08/blob/d8f098aaad50a09ad59eef53bc3cd61825e1a132/E13/validation/B08-C1-acceptance-20261205.md",
+    "a08_c1_acceptance_scope": "C1 双向结果和 A 当次报告交接",
+    "a08_c1_zip_payload_files_verified": 1866,
+    "a08_c1_job_artifacts_verified": 1618,
+    "b08_test_sha": "53681fa76800f51fc954db576f1b2be404085b89",
+    "b08_test_ci": "https://github.com/Delario17/B08-E7-to-the-end/actions/runs/47250754749",
+    "b08_evidence_zip_sha256": "0a75ddaf9b92c7acc283e2f2dbe8d23a60eed21f6d26cac22e9dc9b3a06c270f",
+    "b08_candidate_tag": "v0.9-rc",
+    "b08_candidate_release_url": "https://github.com/Delario17/B08-E7-to-the-end/releases/tag/v0.9-rc"
   }
 }
