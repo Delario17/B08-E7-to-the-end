@@ -1,0 +1,362 @@
+{
+  "runner_sha": "53681fa76800f51fc954db576f1b2be404085b89",
+  "teaching_image_id": "sha256:4b096c10dbbe7cb815c24b7a5af74a6731cdfb8667cf22975f56c48244f8405f",
+  "tests": {
+    "C1-A08-report": {
+      "job_id": "job-a40a46cc774641c4a767b7abcb1587a4",
+      "trace_id": "trace-74a1915185e8471f9407d302e9978ba1",
+      "status": "SUCCEEDED",
+      "base_commit": "888ae295c70b4475c28611ffabf6a516f0e519b4",
+      "target_commit": "52b06d05df7a2bc8df13bb82e74714e99e1022e4",
+      "stages": [
+        "draft",
+        "fixed-md",
+        "repair",
+        "recheck"
+      ],
+      "artifact_count": 100,
+      "evidence_path": "work/C1-A08-report/",
+      "candidate_image_id": "sha256:ea808eb02cb152d2ea731f6ac77bacbf5da8f823a96a9d1217669b42179d38f8",
+      "patch_sha256": "1d3b2eeaf93f9d4489b46d47945cf513ff5d0272ac725d25ca43982887fbe705",
+      "remaining_missing": 0
+    },
+    "C2-old-report": {
+      "job_id": "job-55ef2a7ddb5b4fc7a7f669df89042f2f",
+      "trace_id": "trace-00649ba806884092a233ea74f244099e",
+      "status": "FAILED",
+      "base_commit": "888ae295c70b4475c28611ffabf6a516f0e519b4",
+      "target_commit": "52b06d05df7a2bc8df13bb82e74714e99e1022e4",
+      "stages": [
+        "draft"
+      ],
+      "artifact_count": 48,
+      "evidence_path": "work/C2-old-report/",
+      "error_code": "STALE_REPORT"
+    },
+    "C3-altered-report": {
+      "job_id": "job-e998c923b6214bb49d87a83558d17dba",
+      "trace_id": "trace-e10782296c534173bfd46996c2b2342e",
+      "status": "FAILED",
+      "base_commit": "888ae295c70b4475c28611ffabf6a516f0e519b4",
+      "target_commit": "52b06d05df7a2bc8df13bb82e74714e99e1022e4",
+      "stages": [
+        "draft"
+      ],
+      "artifact_count": 48,
+      "evidence_path": "work/C3-altered-report/",
+      "error_code": "ARTIFACT_HASH_MISMATCH"
+    },
+    "H1-jsmn": {
+      "job_id": "job-633ee3a7924a4101aeca49795427a1c1",
+      "trace_id": "trace-f0354889e720439a810890be9dff8d26",
+      "status": "SUCCEEDED",
+      "base_commit": "66a6dafcc20cea76bf017923d3db725d78407845",
+      "target_commit": "948a1d30cd758d32d45a50f788e5a95fb1d89c69",
+      "stages": [
+        "draft",
+        "full-check",
+        "incremental-check",
+        "repair",
+        "recheck"
+      ],
+      "artifact_count": 177,
+      "evidence_path": "work/H1-jsmn/",
+      "candidate_image_id": "sha256:45847bae7d49352b531da7fd18ed5a213e5c7db1f79541e18466ca1ef4afec18",
+      "patch_sha256": "8598e9b539354b5b628a6d992932cf1602c8acf6c75e75af3a73ba32f3fe51ba",
+      "remaining_missing": 0
+    },
+    "H2-inih": {
+      "job_id": "job-7994dd4416f44fb5b88bce729437d6f8",
+      "trace_id": "trace-5e81b8365a39449c940fc52e6e3c0b80",
+      "status": "SUCCEEDED",
+      "base_commit": "aafc740a2cac05a74541abede93b7d59ed23b87f",
+      "target_commit": "3aadb81763c79651e4dfa99b725ba921ee2b8a39",
+      "stages": [
+        "draft",
+        "full-check",
+        "incremental-check",
+        "repair",
+        "recheck"
+      ],
+      "artifact_count": 177,
+      "evidence_path": "work/H2-inih/",
+      "candidate_image_id": "sha256:22585bd23372888241a39b3234f929e3ab85162566fa09c92d3d499b672d0f70",
+      "patch_sha256": "2c9db75d9a84e3271257c94bae1fa67dd007c455d1db920c2d94b0ae92b5b4ac",
+      "remaining_missing": 0
+    },
+    "H3-tiny-aes": {
+      "job_id": "job-4161c4296b534c93bf9c227ee3dda3c3",
+      "trace_id": "trace-cfd7287c330c46149a8f1262f979b755",
+      "status": "SUCCEEDED",
+      "base_commit": "dc8099306d7023b7337328d718149973e7b17978",
+      "target_commit": "5640bb69a01e64559207e9f74d15a9ae71a4d0f3",
+      "stages": [
+        "draft",
+        "full-check",
+        "incremental-check",
+        "repair",
+        "recheck"
+      ],
+      "artifact_count": 177,
+      "evidence_path": "work/H3-tiny-aes/",
+      "candidate_image_id": "sha256:6b400284e79b2aa22daca48237c05a22f86964488bf55f95bf5dc35b337f8061",
+      "patch_sha256": "ccd510fc4ebbd03405bf0f0e73c1624e9d5a88480de0820aebe8f781e41773b5",
+      "remaining_missing": 0
+    },
+    "a08-independent": {
+      "job_id": "job-459f4cac88b9467eb530071bbc52e6ce",
+      "trace_id": "trace-d70b629f053e41d7a15605da82ce5694",
+      "status": "SUCCEEDED",
+      "base_commit": "8ab144677d9416a8ea5394efb5722d80dcb2d4df",
+      "target_commit": "25f4fef9b8038d79c1df235af9443f7d3246ac37",
+      "stages": [
+        "draft",
+        "full-check",
+        "incremental-check",
+        "repair",
+        "recheck"
+      ],
+      "artifact_count": 159,
+      "evidence_path": "work/a08-independent/",
+      "candidate_image_id": "sha256:0c906d37ebef1435fe5b60122c7acef32408978c01d2d1b42a04ce0f65bffc92",
+      "patch_sha256": "e40890ba3189adb69c054a8156e389595a12526731a639fc8ef743c8bbc632e0",
+      "remaining_missing": 0
+    },
+    "C4-a08-build-timeout": {
+      "job_id": "job-cfa25c2f4b0b4a318065c1b1d8025435",
+      "trace_id": "trace-75c9284165d143968f462ab18320c6eb",
+      "status": "FAILED",
+      "base_commit": "8ab144677d9416a8ea5394efb5722d80dcb2d4df",
+      "target_commit": "25f4fef9b8038d79c1df235af9443f7d3246ac37",
+      "stages": [],
+      "artifact_count": 36,
+      "evidence_path": "work/C4-a08-build-timeout/",
+      "error_code": "DRAFT_FAILED"
+    },
+    "E14-fixed": {
+      "job_id": "job-aacdf926d0a04ea387988f6f9cedd1ac",
+      "trace_id": "trace-6c6215dcb6ae474d932e934f2a14d69b",
+      "status": "SUCCEEDED",
+      "base_commit": "5ae085b2544cff4cbbc71fd516aad915e7318383",
+      "target_commit": "814dec4ee4a84070de15b6eae57ef330f3a9ad7b",
+      "stages": [
+        "draft",
+        "full-check",
+        "incremental-check",
+        "repair",
+        "recheck"
+      ],
+      "artifact_count": 162,
+      "evidence_path": "work/E14-fixed/",
+      "candidate_image_id": "sha256:97f2e5ebf055ea6a1549b4f9a88eac066f9c04acbaf02d7489741b12d645ca95",
+      "patch_sha256": "88074f66c291dcad1344c48f6a2b9ddd42d235d9d0415c85fb33310c5b7cb2af",
+      "remaining_missing": 0
+    },
+    "E14-B08": {
+      "job_id": "job-dcf8f52e74db4c288e6032b45f928713",
+      "trace_id": "trace-dd017423c7cd4e878818e5ff26adbd68",
+      "status": "SUCCEEDED",
+      "base_commit": "888ae295c70b4475c28611ffabf6a516f0e519b4",
+      "target_commit": "52b06d05df7a2bc8df13bb82e74714e99e1022e4",
+      "stages": [
+        "draft",
+        "full-check",
+        "incremental-check",
+        "repair",
+        "recheck"
+      ],
+      "artifact_count": 167,
+      "evidence_path": "work/E14-B08/",
+      "candidate_image_id": "sha256:3973760daef7c009e38567e18d625cbc8618c1065cdb2baffc131868d1fe8053",
+      "patch_sha256": "1d3b2eeaf93f9d4489b46d47945cf513ff5d0272ac725d25ca43982887fbe705",
+      "remaining_missing": 0
+    },
+    "E14-A08": {
+      "job_id": "job-f9fccf36b0464e6a9300058adfb79124",
+      "trace_id": "trace-40f798c2b25844b8aa3c6984a7a24151",
+      "status": "SUCCEEDED",
+      "base_commit": "8ab144677d9416a8ea5394efb5722d80dcb2d4df",
+      "target_commit": "25f4fef9b8038d79c1df235af9443f7d3246ac37",
+      "stages": [
+        "draft",
+        "full-check",
+        "incremental-check",
+        "repair",
+        "recheck"
+      ],
+      "artifact_count": 165,
+      "evidence_path": "work/E14-A08/",
+      "candidate_image_id": "sha256:14da32fd93bbc7ad3562c5382387e5cca541aafb91c8841eda16d765a87cbb8c",
+      "patch_sha256": "e40890ba3189adb69c054a8156e389595a12526731a639fc8ef743c8bbc632e0",
+      "remaining_missing": 0
+    },
+    "E14-timeout": {
+      "job_id": "job-f8f06cf2d43a4ddba1af395167666b56",
+      "trace_id": "trace-153f2dcf0a36410ab8264b580a5e5646",
+      "status": "FAILED",
+      "base_commit": "8ab144677d9416a8ea5394efb5722d80dcb2d4df",
+      "target_commit": "25f4fef9b8038d79c1df235af9443f7d3246ac37",
+      "stages": [],
+      "artifact_count": 37,
+      "evidence_path": "work/E14-timeout/",
+      "error_code": "TIMEOUT"
+    },
+    "E14-recovery": {
+      "job_id": "job-46625fe6d22d482c890d807412e7e69a",
+      "trace_id": "trace-64f0b7d526c042f4962ccfcd90a00b12",
+      "status": "SUCCEEDED",
+      "base_commit": "8ab144677d9416a8ea5394efb5722d80dcb2d4df",
+      "target_commit": "25f4fef9b8038d79c1df235af9443f7d3246ac37",
+      "stages": [
+        "draft",
+        "full-check",
+        "incremental-check",
+        "repair",
+        "recheck"
+      ],
+      "artifact_count": 165,
+      "evidence_path": "work/E14-recovery/",
+      "candidate_image_id": "sha256:595bec8050b36d1fd169997a4931695262995c967c538794ad3c92792f14e7a1",
+      "patch_sha256": "e40890ba3189adb69c054a8156e389595a12526731a639fc8ef743c8bbc632e0",
+      "remaining_missing": 0
+    }
+  },
+  "a08_provided_handoff": {
+    "runner_repository": "https://github.com/LoShell/DevOps-Course-Assignment-A08",
+    "runner_commit": "e9fb4ba022c59f17b31fc97cd2a927b52ce0e509",
+    "image_id": "sha256:965dfc2f38c05e28d28ed2901818daf4bfffd3192e0bc10b900d727a1ef4d3f7",
+    "architecture": "x86_64",
+    "target_commit": "52b06d05df7a2bc8df13bb82e74714e99e1022e4",
+    "job_id": "job-574a218e4def42ea90c985769fba6910",
+    "trace_id": "trace-cd5fdc6b669b4e65ab6e7b5854464e9d",
+    "status": "SUCCEEDED",
+    "exit_code": 0,
+    "verified_artifacts": 87,
+    "incremental_report_sha256": "cc976f6277c7cb71f541fa010ed411a504fb65e638af48c41098c4a392e73aaa",
+    "scope": "A侧检测成功；B侧消费、修复与复检待回传，不代表C1全链路通过"
+  },
+  "c5_rollback": {
+    "before_commit": "25f4fef9b8038d79c1df235af9443f7d3246ac37",
+    "after_commit": "25f4fef9b8038d79c1df235af9443f7d3246ac37",
+    "before_makefile_sha256": "ab35bda3d5bf1ba02394a04bddcb8ec23a2e3ba67d7be938be3e49fed9b1d5d0",
+    "after_makefile_sha256": "ab35bda3d5bf1ba02394a04bddcb8ec23a2e3ba67d7be938be3e49fed9b1d5d0",
+    "accepted": false,
+    "checks": {
+      "patch_applies": true
+    },
+    "error": "COMMAND_FAILED ['make', 'app']\ngcc -O0 -include absent-e13-test-header.h -c main.c -o main.o\n<command-line>: fatal error: absent-e13-test-header.h: No such file or directory\ncompilation terminated.\nmake: *** [Makefile:5: main.o] Error 1\n",
+    "source_unchanged": true,
+    "rollback": true
+  },
+  "c7_c8_api": {
+    "status": "PASSED",
+    "failed_job": "job-4cf8ddfb527f4f39b2f5d4952911f046",
+    "failed_trace": "trace-22308a7325cf46e3ac084a4a7f9b5e63",
+    "successful_job": "job-05d0f65041ee4600a6aec18e33c81ce9",
+    "successful_trace": "trace-368e299f4c194c369c249b3f671c673b",
+    "verified_artifacts": 85,
+    "same_input_http": 202,
+    "different_input_http": 409
+  },
+  "c6_runtime_scan": "runtime log scan: text_files=1713 hits=0 errors=0",
+  "a08_helper_incremental": {
+    "baseline_output": "1",
+    "unpatched_incremental_output": "1",
+    "patched_incremental_output": "3",
+    "clean_rebuild_output": "3"
+  },
+  "registry_policy": {
+    "rules": [
+      {
+        "action": "CONVERT",
+        "selector": {
+          "identifier": "docker-image://docker.io/library/python:3.13-slim@sha256:70729b46c69b4f1e97c4822c1af3df53a1476cf5ddc6c087c0c10bc3a5678c2f"
+        },
+        "updates": {
+          "identifier": "docker-image://m.daocloud.io/docker.io/library/python:3.13-slim@sha256:70729b46c69b4f1e97c4822c1af3df53a1476cf5ddc6c087c0c10bc3a5678c2f"
+        }
+      }
+    ]
+  },
+  "a08_candidate_sha256": "f452e29d63fdc65176d94d5fa302d24764f318a9296b0b86bf5b457d0bd88539",
+  "source_archive_sha256": "fb55941d9edb3e9bad98a193b8ce0828eafd533f8974c6a149085c8cccd75917",
+  "input_archives_sha256": {
+    "A08-on-B08-E13.tar.gz": "501a87a6a751beafa1de594e6cc3072f1cc0661ccfd56d476f4d1c9f6a9a7172",
+    "A08-E13-project-v2.tar.gz": "99d7710727de411fa38119f283815198d37a7a5697544f7a945da9518702de02"
+  },
+  "ci": {
+    "a08": [
+      {
+        "conclusion": "success",
+        "headSha": "e9fb4ba022c59f17b31fc97cd2a927b52ce0e509",
+        "status": "completed",
+        "url": "https://github.com/LoShell/DevOps-Course-Assignment-A08/actions/runs/47304012581",
+        "workflowName": "E11-E12 integration"
+      },
+      {
+        "conclusion": "success",
+        "headSha": "e9fb4ba022c59f17b31fc97cd2a927b52ce0e509",
+        "status": "completed",
+        "url": "https://github.com/LoShell/DevOps-Course-Assignment-A08/actions/runs/47304012714",
+        "workflowName": "E8-E10 teaching validation"
+      },
+      {
+        "conclusion": "success",
+        "headSha": "e9fb4ba022c59f17b31fc97cd2a927b52ce0e509",
+        "status": "completed",
+        "url": "https://github.com/LoShell/DevOps-Course-Assignment-A08/actions/runs/47304012590",
+        "workflowName": "E7 A quality gate"
+      },
+      {
+        "conclusion": "failure",
+        "headSha": "e9fb4ba022c59f17b31fc97cd2a927b52ce0e509",
+        "status": "completed",
+        "url": "https://github.com/LoShell/DevOps-Course-Assignment-A08/actions/runs/47304012651",
+        "workflowName": "E13-E14 integration gate"
+      }
+    ],
+    "b08": [
+      {
+        "conclusion": "success",
+        "status": "completed",
+        "url": "https://github.com/Delario17/B08-E7-to-the-end/actions/runs/47250754748",
+        "workflowName": "E7 B quality gate"
+      },
+      {
+        "conclusion": "success",
+        "status": "completed",
+        "url": "https://github.com/Delario17/B08-E7-to-the-end/actions/runs/47250754838",
+        "workflowName": "E8-E10 teaching validation"
+      },
+      {
+        "conclusion": "success",
+        "status": "completed",
+        "url": "https://github.com/Delario17/B08-E7-to-the-end/actions/runs/47250754749",
+        "workflowName": "E13-E14 integration gate"
+      },
+      {
+        "conclusion": "success",
+        "status": "completed",
+        "url": "https://github.com/Delario17/B08-E7-to-the-end/actions/runs/47250754808",
+        "workflowName": "E11-E12 integration"
+      }
+    ]
+  },
+  "final_acceptance": {
+    "date_china": "2026-12-06",
+    "a08_release_tag": "v0.9-rc",
+    "a08_release_sha": "d8f098aaad50a09ad59eef53bc3cd61825e1a132",
+    "a08_formal_e14_test_sha": "781486f2dbe65b6ef087d3a503544facd2dc548e",
+    "a08_release_url": "https://github.com/LoShell/DevOps-Course-Assignment-A08/releases/tag/v0.9-rc",
+    "a08_release_ci": "https://github.com/LoShell/DevOps-Course-Assignment-A08/actions/runs/47541494506",
+    "a08_c1_acceptance_url": "https://github.com/LoShell/DevOps-Course-Assignment-A08/blob/d8f098aaad50a09ad59eef53bc3cd61825e1a132/E13/validation/B08-C1-acceptance-20261205.md",
+    "a08_c1_acceptance_scope": "C1 双向结果和 A 当次报告交接",
+    "a08_c1_zip_payload_files_verified": 1866,
+    "a08_c1_job_artifacts_verified": 1618,
+    "b08_test_sha": "53681fa76800f51fc954db576f1b2be404085b89",
+    "b08_test_ci": "https://github.com/Delario17/B08-E7-to-the-end/actions/runs/47250754749",
+    "b08_evidence_zip_sha256": "0a75ddaf9b92c7acc283e2f2dbe8d23a60eed21f6d26cac22e9dc9b3a06c270f",
+    "b08_candidate_tag": "v0.9-rc",
+    "b08_candidate_release_url": "https://github.com/Delario17/B08-E7-to-the-end/releases/tag/v0.9-rc"
+  }
+}
